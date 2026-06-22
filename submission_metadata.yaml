@@ -1,0 +1,53 @@
+# Redrob Hackathon - Submission Metadata
+
+team_name: "PARTICIPANT_ID"
+
+primary_contact:
+  name: "Full Name"
+  email: "primary@example.com"
+  phone: "+91-XXXXXXXXXX"
+
+team_members:
+  - name: "Full Name"
+    email: "primary@example.com"
+    role: "ML Engineer"
+
+github_repo: "https://github.com/YOUR_USERNAME/YOUR_REPO"
+sandbox_link: "https://huggingface.co/spaces/YOUR_USERNAME/redrob-ranker"
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./PARTICIPANT_ID.csv"
+
+compute:
+  platform: "Local Windows machine"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.12.5"
+  os: "Windows"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+ai_tools_used:
+  - "ChatGPT"
+
+ai_usage_summary: |
+  Used ChatGPT/Codex as an engineering assistant for implementation, tests,
+  documentation, and code review. The ranking step itself is deterministic,
+  local, CPU-only, and does not send candidate data to hosted model APIs.
+
+methodology_summary: |
+  Streaming hybrid ranker for the Senior AI Engineer JD. The system prioritizes
+  career-history evidence of production retrieval, ranking, recommendation,
+  vector search, and evaluation systems; uses trusted skill evidence as support;
+  adjusts for behavioral availability and India/Pune/Noida logistics; and
+  penalizes non-technical keyword stuffing, services-only careers, stale
+  profiles, title hopping, and implausible skill signals. A local TF-IDF rerank
+  is applied only to the strongest candidate band. Ranking is CPU-only,
+  no-network, and reproducible with a single command.
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true

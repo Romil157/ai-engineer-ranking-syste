@@ -1,0 +1,14 @@
+candidates.jsonl
+candidates.jsonl.gz
+sample_candidates.json
+*.csv
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.test-artifacts/
+*.pyc
+*.pyo
+*.log
